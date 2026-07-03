@@ -1,0 +1,6 @@
+{
+  "name": "MRD Decorating and Property Services",
+  "description": "Professional decorating, media walls, painting, and comprehensive property services in New Rossington, Doncaster, UK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
